@@ -1,0 +1,4 @@
+JVM: 21.0.13.1
+OS: Windows 11 (amd64)
+Reversed (Commons Lang): avaJ
+Привіт зі збірки!

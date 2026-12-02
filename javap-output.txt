@@ -1,0 +1,44 @@
+Compiled from "Main.java"
+public final class ua.edu.duikt.practical1.Main {
+  private ua.edu.duikt.practical1.Main();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: invokestatic  #7                  // Method printEnvironment:()V
+       3: return
+
+  static void printEnvironment();
+    Code:
+       0: ldc           #12                 // String java.version
+       2: invokestatic  #14                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       5: astore_0
+       6: ldc           #20                 // String os.name
+       8: invokestatic  #14                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      11: ldc           #22                 // String os.arch
+      13: invokestatic  #14                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      16: invokedynamic #24,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      21: astore_1
+      22: ldc           #28                 // String Java
+      24: invokestatic  #30                 // Method org/apache/commons/lang3/StringUtils.reverse:(Ljava/lang/String;)Ljava/lang/String;
+      27: astore_2
+      28: getstatic     #35                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      31: aload_0
+      32: invokedynamic #39,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      37: invokevirtual #41                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      40: getstatic     #35                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      43: aload_1
+      44: invokedynamic #47,  0             // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      49: invokevirtual #41                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      52: getstatic     #35                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      55: aload_2
+      56: invokedynamic #48,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      61: invokevirtual #41                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      64: getstatic     #35                 // Field java/lang/System.out:Ljava/io/PrintStream;
+      67: ldc           #49                 // String Привіт зі збірки!
+      69: invokevirtual #41                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      72: return
+}
