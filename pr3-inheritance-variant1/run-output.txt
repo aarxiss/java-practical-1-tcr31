@@ -1,0 +1,14 @@
+=== Створення автомобіля ===
+[Transport] конструктор: Skoda
+[Car] конструктор: Skoda
+car.describe(): Базовий транспорт: Skoda -> автомобіль, кількість місць: 5
+=== Посилання базового типу ===
+[Transport] конструктор: Toyota
+[Car] конструктор: Toyota
+vehicle.label: Toyota
+vehicle.describe(): Базовий транспорт: Toyota -> автомобіль, кількість місць: 4
+=== Другий похідний клас ===
+[Transport] конструктор: Honda
+[Motorcycle] конструктор: Honda
+motorcycle.label: Honda
+motorcycle.describe(): Базовий транспорт: Honda -> мотоцикл, двигун 500 см³

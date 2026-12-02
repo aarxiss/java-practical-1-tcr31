@@ -1,0 +1,4 @@
+C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-3\target\negative-checks\WrongAssignment.java:5: error: incompatible types: Transport cannot be converted to Car
+    Car car = new Transport("Base");
+              ^
+1 error
