@@ -1,0 +1,40 @@
+Access is denied.
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< ua.edu.duikt:java-practical-2-player >----------------
+[INFO] Building java-practical-2-player 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24724 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ java-practical-2-player ---
+[INFO] Deleting C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ java-practical-2-player ---
+[INFO] skip non existing resourceDirectory C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ java-practical-2-player ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ java-practical-2-player ---
+[INFO] skip non existing resourceDirectory C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ java-practical-2-player ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ java-practical-2-player ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ java-practical-2-player ---
+[INFO] Building jar: C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\java-practical-2-player-1.0.0.jar
+[INFO] 
+[INFO] --- shade:3.6.0:shade (default) @ java-practical-2-player ---
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\java-practical-2-player-1.0.0.jar with C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\java-practical-2-player-1.0.0-shaded.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.401 s
+[INFO] Finished at: 2026-12-02T19:39:29+02:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,22 @@
+[same-package-visible] expectedCompile=True; exitCode=0; check=True
+[same-package-private] expectedCompile=False; exitCode=1; check=True
+  C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\access-checks\same\SamePackagePrivate.java:4: error: nickname has private access in Player
+          String nickname = player.nickname;
+                                  ^
+  1 error
+[other-package-fields] expectedCompile=False; exitCode=1; check=True
+  C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\access-checks\other\OtherPackageFields.java:5: error: nickname has private access in Player
+          String nickname = player.nickname;
+                                  ^
+  C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\access-checks\other\OtherPackageFields.java:6: error: level is not public in Player; cannot be accessed from outside package
+          String level = player.level;
+                               ^
+  C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\access-checks\other\OtherPackageFields.java:7: error: score has protected access in Player
+          int score = player.score;
+                            ^
+  3 errors
+[final-reassignment] expectedCompile=False; exitCode=1; check=True
+  C:\Users\User\Documents\Codex\2026-12-02\new-chat\outputs\java-practical-2\target\access-checks\final\FinalReassignment.java:5: error: cannot assign a value to final variable id
+          id = 6;
+          ^
+  1 error

@@ -1,0 +1,22 @@
+=== Об'єкти класу Player ===
+Player{id=1, nickname='Без імені', level='Початківець', score=0}
+Player{id=2, nickname='Mira', level='Початківець', score=0}
+Player{id=3, nickname='Raven', level='Майстер', score=275}
+
+=== Доступ у тому самому пакеті ===
+package-private level='Майстер', protected score=275, public online=true, static playersCreated=3
+
+=== Доступ з іншого пакета ===
+public getNickname(): Raven
+public getId(): 3
+public online field: true
+private, package-private та protected поля напряму недоступні.
+
+=== Звичайне і static-поля ===
+Нікнейми різних об'єктів: Без імені / Mira
+Спільне static-поле Player.playersCreated: 3
+Після зміни через клас: 10
+
+=== final-поле ===
+id після створення: 3
+Змінити id після конструктора неможливо: поле оголошене final.
