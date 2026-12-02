@@ -39,6 +39,8 @@ try {
     $required = @(
         '[Transport] конструктор: Toyota',
         '[Car] конструктор: Toyota',
+        'car.label: Автомобіль',
+        'car.describe(): Базовий транспорт: Toyota -> автомобіль, кількість місць: 4',
         'vehicle.label: Toyota',
         'vehicle.describe(): Базовий транспорт: Toyota -> автомобіль, кількість місць: 4',
         'motorcycle.label: Honda',

@@ -7,11 +7,12 @@ import ua.edu.duikt.pr3.model.Transport;
 public class Main {
     public static void main(String[] args) {
         System.out.println("=== Створення автомобіля ===");
-        Car car = new Car("Skoda", 5);
+        Car car = new Car("Toyota", 4);
+        System.out.println("car.label: " + car.label);
         System.out.println("car.describe(): " + car.describe());
 
         System.out.println("=== Посилання базового типу ===");
-        Transport vehicle = new Car("Toyota", 4);
+        Transport vehicle = car;
         System.out.println("vehicle.label: " + vehicle.label);
         System.out.println("vehicle.describe(): " + vehicle.describe());
 
